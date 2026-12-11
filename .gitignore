@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Pipeline data and outputs (large; not part of the repository)
+/data/
+/logs/
+/inference_logs/
+/weights/
+/jax_compilation_cache*/
+*.sif
+*.clstr
+*.bak*
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

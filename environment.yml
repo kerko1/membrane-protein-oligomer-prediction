@@ -1,0 +1,15 @@
+name: homo-oligomers
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.10
+  - pip
+  - tqdm>=4.60
+  - gemmi>=0.6
+  - pytest>=7
+  - cd-hit          # redundancy filtering (scripts/run_cd_hit.sh)
+  - pip:
+      - -e .
+# Not available from conda and installed separately:
+#   AlphaFold 3 (Singularity image + model parameters), TMDet, SLURM, Singularity/Apptainer.

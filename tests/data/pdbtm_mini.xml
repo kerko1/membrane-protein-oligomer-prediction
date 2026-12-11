@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Minimal PDBTM-style dump used by the tests. -->
+<pdbtmall xmlns="https://pdbtm.unitmp.org">
+  <!-- homo-dimer: kept as 1hom_A_2 -->
+  <pdbtm ID="1hom">
+    <CHAIN CHAINID="A"><SEQ>MKTAY IAKQR
+      QISFV</SEQ></CHAIN>
+    <CHAIN CHAINID="B"><SEQ>MKTAYIAKQRQISFV</SEQ></CHAIN>
+  </pdbtm>
+  <!-- monomer: dropped -->
+  <pdbtm ID="2mon">
+    <CHAIN CHAINID="A"><SEQ>GILGFVFTL</SEQ></CHAIN>
+  </pdbtm>
+  <!-- A3B3 hetero-homo-oligomer: kept as 3het_A_3, 3het_B_3 -->
+  <pdbtm ID="3het">
+    <CHAIN CHAINID="A"><SEQ>AAAA</SEQ></CHAIN>
+    <CHAIN CHAINID="B"><SEQ>CCCC</SEQ></CHAIN>
+    <CHAIN CHAINID="C"><SEQ>AAAA</SEQ></CHAIN>
+    <CHAIN CHAINID="D"><SEQ>CCCC</SEQ></CHAIN>
+    <CHAIN CHAINID="E"><SEQ>AAAA</SEQ></CHAIN>
+    <CHAIN CHAINID="F"><SEQ>CCCC</SEQ></CHAIN>
+  </pdbtm>
+  <!-- A2B2: equal copy numbers but not > 2, dropped -->
+  <pdbtm ID="4a2b">
+    <CHAIN CHAINID="A"><SEQ>AAAA</SEQ></CHAIN>
+    <CHAIN CHAINID="B"><SEQ>CCCC</SEQ></CHAIN>
+    <CHAIN CHAINID="C"><SEQ>AAAA</SEQ></CHAIN>
+    <CHAIN CHAINID="D"><SEQ>CCCC</SEQ></CHAIN>
+  </pdbtm>
+  <!-- heteromer A2B1: dropped -->
+  <pdbtm ID="5htm">
+    <CHAIN CHAINID="A"><SEQ>AAAA</SEQ></CHAIN>
+    <CHAIN CHAINID="B"><SEQ>AAAA</SEQ></CHAIN>
+    <CHAIN CHAINID="C"><SEQ>DDDD</SEQ></CHAIN>
+  </pdbtm>
+  <!-- long homo-trimer, sequence > 60 residues so FASTA output is wrapped -->
+  <pdbtm ID="6lng">
+    <CHAIN CHAINID="A"><SEQ>MKTAYIAKQRQISFVKSHFSRQLEERLGLIEVQAPILSRVGDGTQDNLSGAEKAVQVKVKALPDAQ</SEQ></CHAIN>
+    <CHAIN CHAINID="B"><SEQ>MKTAYIAKQRQISFVKSHFSRQLEERLGLIEVQAPILSRVGDGTQDNLSGAEKAVQVKVKALPDAQ</SEQ></CHAIN>
+    <CHAIN CHAINID="C"><SEQ>MKTAYIAKQRQISFVKSHFSRQLEERLGLIEVQAPILSRVGDGTQDNLSGAEKAVQVKVKALPDAQ</SEQ></CHAIN>
+  </pdbtm>
+</pdbtmall>

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "homo-oligomers"
+version = "1.0.0"
+description = "AlphaFold 3 oligomeric-state prediction pipeline for transmembrane homo-oligomers (PDBTM)."
+readme = "README.md"
+requires-python = ">=3.10"
+# TODO before publishing: add your name/e-mail and choose a licence (see README).
+authors = [{ name = "Kornel" }]
+dependencies = [
+    "tqdm>=4.60",
+]
+
+[project.optional-dependencies]
+# TMDet post-processing (CIF entity consolidation)
+tmdet = ["gemmi>=0.6"]
+test = ["pytest>=7", "gemmi>=0.6"]
+dev = ["pytest>=7", "gemmi>=0.6", "ruff>=0.4"]
+
+[project.scripts]
+homo-oligomers = "homo_oligomers.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]

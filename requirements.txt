@@ -1,0 +1,6 @@
+# Runtime
+tqdm>=4.60
+# TMDet post-processing (optional: `pip install ".[tmdet]"`)
+gemmi>=0.6
+# Tests (optional: `pip install ".[test]"`)
+pytest>=7
